@@ -4,7 +4,7 @@ go 1.23.4
 
 require (
 	github.com/dosquad/mage v0.2.1
-	github.com/magefile/mage v1.15.0
+	github.com/magefile/mage v1.17.2
 )
 
 require (
